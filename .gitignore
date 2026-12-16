@@ -1,0 +1,65 @@
+# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+
+# Compiled output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Node
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/mcp.json
+.history/*
+
+# Miscellaneous
+/.angular/cache
+.sass-cache/
+/connect.lock
+/coverage
+/libpeerconnection.log
+testem.log
+/typings
+__screenshots__/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Cloudflare Pages local secrets (never commit)
+.dev.vars
+
+# Playwright E2E — saved auth session, secrets, reports, generated artifacts
+playwright/.auth/
+.env.e2e
+/playwright-report
+/test-results
+/blob-report
+.playwright-cli/
+
+# Wrangler local state (generated, not for version control)
+.wrangler/
+
+# 10x course tooling — managed by 10x-cli, kept local (not version-controlled).
+# Note: .claude/settings.json and .claude/hooks/ are intentionally tracked.
+.claude/skills/
+.claude/prompts/
+.claude/.10x-cli-manifest.json
+.agents/skills/
